@@ -1,7 +1,8 @@
 Hello!
 I would like to make few points when I was designing and developing this app. The importance of simplicity plays important role when designing web services and application. This application is build with Responsive design for desktop and mobile.
 
-![Image todo app](https://raw.githubusercontent.com/Juhok/todo/c0ec9a9a2369abaa800830f2e137cbb44fa98986/ApplicationImage.PNG)
+![New](https://raw.githubusercontent.com/Juhok/todo/0f3a52974eefceb880dbe8b6cca3c46f47848b3f/newestiteration.PNG)
+
 
 Technology# 
 Technology behind this application was:
@@ -28,5 +29,9 @@ Design Tools:
 - Photoshop
 - Pinterest
 - Bootstrap documentation
+
+
+![Image todo app](https://raw.githubusercontent.com/Juhok/todo/c0ec9a9a2369abaa800830f2e137cbb44fa98986/ApplicationImage.PNG)
+The old iteration without styling
 
 ***
